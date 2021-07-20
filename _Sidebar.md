@@ -4,4 +4,4 @@
 
 **FAQ**
 
-* [Lis of Questions](https://github.com/espressif/arduino-esp32/wiki/List-of-questions)
+* [List of Questions](https://github.com/espressif/arduino-esp32/wiki/List-of-questions)
