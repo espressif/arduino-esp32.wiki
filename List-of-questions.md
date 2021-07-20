@@ -6,4 +6,4 @@ Please feel free to contribute if you find out that some Frequently Asked Questi
 
 ### Example of question title
 
-Explanation of the issue.
+Answer for given question.
