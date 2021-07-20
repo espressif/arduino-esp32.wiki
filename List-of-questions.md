@@ -4,6 +4,6 @@ If it's possible we are going right to the answer with brief explanation. If the
 
 Please feel free to contribute if you find out that some Frequently Asked questions is missing below.
 
-# Example of question title
+### Example of question title
 
 Explanation of the issue.
