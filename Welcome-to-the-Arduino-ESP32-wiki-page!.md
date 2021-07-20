@@ -1,3 +1,0 @@
-The purpose of this page is only for collecting Frequently Asked Questions
-
-## The official Documentation is located [here](https://docs.espressif.com/projects/arduino-esp32/en/latest/)
