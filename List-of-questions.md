@@ -4,6 +4,6 @@ If it's possible we are going right to the answer with brief explanation. If the
 
 Please feel free to contribute if you find out that some Frequently Asked Question is missing below.
 
-### Example of question title
+### I want to use some feature in Arduino ESP32 which is available only in ESP-IDF
 
-Answer for given question.
+You can use Arduino as a ESP-IDF component. For more information take a look in [Documentation](https://docs.espressif.com/projects/arduino-esp32/en/latest/esp-idf_component.html)
