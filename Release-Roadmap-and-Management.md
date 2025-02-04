@@ -24,9 +24,9 @@ Format: dd/mm/yyyy
 ## Release Stages
 
 * Planning: preparations, evaluation if the dates can be kept.
-* Freeze: No new PRs will be accepted after this date, unless they are bugfixes. Project is forked from Main. Usually 2 weeks.
+* Freeze: No new PRs will be accepted after this date, unless they are bugfixes. Project is branched from master. Usually 2 weeks.
 * RC1: First release candidate, will only accept critical bugfixes. Usually 1 week.
-* RC2: Second release candidates, will only accepet blocking bugfixes. Usually 1 week.
+* RC2: Second release candidates, will only accept blocking bugfixes. Usually 1 week.
 * Release: Date of Release tag.
 
 ## Release Scheme
