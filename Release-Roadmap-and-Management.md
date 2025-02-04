@@ -17,7 +17,7 @@
 | Release                                  | 12/03/2025 | 30/07/2025 | 01/10/2025 | 10/12/2025 | 25/03/2026 |
 | ESP-IDF Base                             | 5.4        | 5.5        | (TBD)      | (TBD)      | (TBD)      |
 
-Format: dd/mm/yyy
+Format: dd/mm/yyyy
 
 # Release Process Information
 
@@ -35,8 +35,11 @@ Format: dd/mm/yyy
   * Major: ESP-IDF major update or breaking changes (along all potential minor changes and fixes).
   * Minor: ESP-IDF minor update, addition of new features (along all fixes).
   * Fixes: bugfixes only.
-* Backports of Arduino Releases are evaluated on case by case. The launch of a new Major/Minor will replace the previous release.
-
+* The launch of a new Major/Minor will replace the previous release.
+* Arduino Releases do not outlive the ESP-IDF they were built upon.
+* Back-ports of Arduino Releases are evaluated on case by case.
+* No back-ports over outdated/unsupported ESP-IDF releases.
+ 
 ## General Information
 
 * Arduino for ESP32 and Arduino Component for ESP-IDF follow the same release schedule.
