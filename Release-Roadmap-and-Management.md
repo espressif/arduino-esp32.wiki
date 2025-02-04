@@ -32,11 +32,11 @@ Format: dd/mm/yyyy
 ## Release Scheme
 
 * Releases follow the format: Major-Minor-Fixes (x.y.z)
-  * Major: ESP-IDF major update or breaking changes (along all potential minor changes and fixes).
+  * Major: ESP-IDF major update or breaking changes (along minor changes, new features and fixes).
   * Minor: ESP-IDF minor update, addition of new features (along all fixes).
   * Fixes: bugfixes only.
 * The launch of a new Major/Minor will replace the previous release.
-* Arduino Releases do not outlive the ESP-IDF they were built upon.
+* Arduino for ESP32 Releases do not outlive the ESP-IDF they were built upon.
 * Back-ports of Arduino Releases are evaluated on case by case.
 * No back-ports over outdated/unsupported ESP-IDF releases.
  
