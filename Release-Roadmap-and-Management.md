@@ -20,6 +20,10 @@ Format: dd/mm/yyyy
 
 # Release Process Information
 
+## ESP-IDF Dependency
+
+Arduino is built on top of ESP-IDF. This is important to realize that ESP-IDF release schedule changes affect and impact Arduino for ESP32 Releases (both the core and the component). It is important to always evaluate [ESP-IDF Plans](https://github.com/espressif/esp-idf/blob/master/ROADMAP.md).
+
 ## Release Stages
 
 * Planning: preparations, evaluation if the dates can be kept. Project is branched from master. Usually 1 week.
