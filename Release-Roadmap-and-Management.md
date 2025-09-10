@@ -46,7 +46,7 @@ Arduino is built on top of ESP-IDF. This is important to realize that ESP-IDF re
 
 * Arduino for ESP32 and Arduino Component for ESP-IDF follow the same release schedule.
 
-### Previous Releases
+# Previous Releases
 
 | Release | Date       | ESP-IDF |
 |---------|------------|---------|
