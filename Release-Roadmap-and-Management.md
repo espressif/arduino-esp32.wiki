@@ -8,13 +8,13 @@
 
 ## Release milestone dates
 
-| Milestone                                | 3.2        | 3.3        | 3.4        | 3.5        | 4.0        |
+| Milestone                                | 3.3.1      | 3.4        | 4.0        | 4.1        | 4.2        |
 |------------------------------------------|------------|------------|------------|------------|------------|
-| Planning                                 | 05/02/2025 | 25/06/2025 | 27/08/2025 | 05/11/2025 | 18/09/2026 |
-| 1st Release Candidate (RC1)              | 26/02/2025 | 09/07/2025 | 03/09/2025 | 12/11/2025 | 25/03/2026 |
-| 2nd Release Candidate (RC2)              | 12/03/2025 | 30/07/2025 | 17/09/2025 | 26/11/2025 | 11/03/2026 |
-| Release                                  | 26/03/2025 | 06/08/2025 | 01/10/2025 | 10/12/2025 | 25/03/2026 |
-| ESP-IDF Base                             | 5.4        | 5.5        | 5.5.1      | 5.5.1      | 6.0        |
+| Planning                                 | 27/08/2025 | 05/11/2025 | 18/09/2026 |            |            |
+| 1st Release Candidate (RC1)              | -          | 12/11/2025 | 25/03/2026 |            |            |
+| 2nd Release Candidate (RC2)              | -          | 26/11/2025 | 11/03/2026 |            |            |
+| Release                                  | 17/09/2025 | 10/12/2025 | 25/03/2026 | Jun/26     | Sep/26     |
+| ESP-IDF Base                             | 5.5.1      | 5.x        | 6.0        |            |            |
 
 Format: dd/mm/yyyy
 
@@ -46,6 +46,11 @@ Arduino is built on top of ESP-IDF. This is important to realize that ESP-IDF re
 
 * Arduino for ESP32 and Arduino Component for ESP-IDF follow the same release schedule.
 
+### Previous Releases
 
+| Release | Date       | ESP-IDF |
+|---------|------------|---------|
+| 3.2.0   | 26/03/2025 | 5.4     |
+| 3.3.1   | 06/08/2025 | 5.5     |
 
 
