@@ -51,6 +51,6 @@ Arduino is built on top of ESP-IDF. This is important to realize that ESP-IDF re
 | Release | Date       | ESP-IDF |
 |---------|------------|---------|
 | 3.2.0   | 26/03/2025 | 5.4     |
-| 3.3.1   | 06/08/2025 | 5.5     |
+| 3.3.0   | 06/08/2025 | 5.5     |
 
 
