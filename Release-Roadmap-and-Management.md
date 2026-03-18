@@ -8,13 +8,13 @@
 
 ## Release milestone dates
 
-| Milestone                                | 3.3.4      | 4.0        | 4.1        | 4.2        | 4.3        |
+| Milestone                                | 3.3.8      | 4.0        | 4.1        | 4.2        | 4.3        |
 |------------------------------------------|------------|------------|------------|------------|------------|
-| Planning                                 | 05/11/2025 | 18/03/2026 |            |            |            |
-| 1st Release Candidate (RC1)              | -          | 25/03/2026 |            |            |            |
-| 2nd Release Candidate (RC2)              | -          | 11/04/2026 |            |            |            |
-| Release                                  | 12/11/2025 | 25/04/2026 | Jun/26     | Sep/26     | Nov/26     |
-| ESP-IDF Base                             | 5.5.1      | 6.0        |            |            |            |
+| Planning                                 | 18/03/2026 | 08/04/2026 |            |            |            |
+| 1st Release Candidate (RC1)              | -          | 15/04/2026 |            |            |            |
+| 2nd Release Candidate (RC2)              | -          | 29/04/2026 |            |            |            |
+| Release                                  | 08/04/2025 | 02/05/2026 | Jun/26     | Sep/26     | Nov/26     |
+| ESP-IDF Base                             | 5.5.4      | 6.0        |            |            |            |
 
 Format: dd/mm/yyyy
 
